@@ -1,0 +1,56 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: 
+   Date:   
+   
+   Filename: lake_styles.css
+
+*/
+@font-face {
+  font-family: "cac_champagne"; /* 自定义字体家族名称 */
+  src:url("cac_champagne.woff") format('woff');   /* 备用格式 */
+}
+/* 然后应用字体 */
+section#leftcol>h1{
+    font-family: "cac_champagne",sans-serif;
+    font-size:50px;
+    color: rgba(255, 255, 255, 0.8);
+}
+section#leftcol>h1::first-letter{
+    color:crimson
+}
+section#rightcol>nav>h2{
+    font-family: "cac_champagne",sans-serif;
+    font-size:40px;
+    color: aliceblue;
+}
+section#rightcol>blockquote{
+    color: chartreuse;
+}
+section#rightcol>blockquote::before{
+    content: open-quote; 
+}
+section#rightcol>blockquote::after{
+        content: close-quote;
+}
+section#rightcol nav a:link {
+    color: lightgray; 
+}
+
+section#rightcol nav a:visited {
+    color:aqua!important; 
+}
+
+section#rightcol nav a:hover {
+    color: white;
+}
+section>p{
+    color: aliceblue;
+}
+section>aside{
+    color: aliceblue;
+}
